@@ -1,0 +1,82 @@
+.advanced-filters {
+  color: #fff;
+  margin: 2rem 1rem;
+  padding: 1.7rem 1.7rem 0 1.7rem;
+  background: rgb(41, 37, 36);
+  border: 1px solid rgb(68, 64, 60);
+  border-radius: 1rem;
+}
+
+.grid-item__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(264px, 1fr));
+  gap: 1rem;
+}
+
+.filters-grid__item {
+  margin-bottom: 2rem;
+}
+
+.calories-range {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  color: rgb(168, 162, 158);
+  font-family: sans-serif;
+}
+
+.range-input {
+  appearance: none;
+  width: 100%;
+  margin-top: 1rem;
+  background: rgb(68, 64, 60);
+  border-radius: 0.5rem;
+  height: 8px;
+  cursor: pointer;
+  accent-color: coral;
+}
+
+.filters-grid ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-family: sans-serif;
+  color: rgb(214, 211, 209);
+}
+
+.filters-grid ul li {
+  background-color: rgb(68, 64, 60);
+  padding: 0.4rem 0.8rem;
+  border-radius: 1rem;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filters-grid ul li:hover {
+  background: rgb(87, 83, 78);
+}
+
+.selected-type {
+  color: rgb(253, 186, 116);
+  background: #7c2d124d;
+  border: 1px solid rgb(249, 115, 22);
+}
+
+.selected-pref {
+  color: rgb(134, 239, 172);
+  background: #7c2d124d;
+  border: 1px solid rgb(34, 197, 94);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

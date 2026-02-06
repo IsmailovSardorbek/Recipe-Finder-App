@@ -1,0 +1,80 @@
+.hero {
+  text-align: center;
+  padding: 4rem 3rem 0 3rem;
+  max-width: 970px;
+  margin: 0 auto;
+  margin-top: 4rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  margin-top: 2rem;
+}
+
+.hero span {
+  color: rgb(249, 115, 22);
+}
+
+.hero p {
+  font-family: sans-serif;
+  font-size: 1.3rem;
+  color: rgb(214, 211, 209);
+}
+
+.input-group {
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  border: 2px solid rgb(68, 64, 60);
+  padding: 1rem;
+  margin: 3rem auto;
+  border-radius: 1rem;
+  transition: all 0.2s ease;
+  color: rgb(168, 162, 158);
+  font-size: 1.3rem;
+  background: rgb(41, 37, 36);
+}
+
+.search-input {
+  border: 0;
+  outline: 0;
+  background: 0;
+  width: 100%;
+  color: #fff;
+  font-size: 1rem;
+}
+
+::-webkit-input-placeholder {
+  color: rgb(168, 162, 158);
+  font-size: 1.2rem;
+}
+
+.input-group:focus-within {
+  border-color: rgb(249, 115, 22);
+}
+
+.hide {
+  display: none;
+}
+
+.show {
+  display: block;
+}
+
+.clear-text {
+  font-size: 12px;
+  cursor: pointer;
+}
+
+@media (width < 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+}

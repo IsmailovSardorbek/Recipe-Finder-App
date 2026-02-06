@@ -1,0 +1,87 @@
+.ingredients {
+  margin-top: 2rem;
+}
+
+.ingredients h2 {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.ingredients-list {
+  font-family: sans-serif;
+  color: rgb(214 211 209);
+  margin: 1rem 1rem 2rem 1rem;
+}
+
+.ingredients-list li {
+  margin-bottom: 0.8rem;
+  font-size: 17px;
+  padding: 0.8rem 0.5rem;
+  transition: all 0.2s ease;
+  border-radius: 0.5rem;
+}
+
+.ingredients-list li::marker {
+  color: rgb(251 146 60);
+  font-size: 20px;
+}
+
+.ingredients-list li:hover {
+  background-color: #44403c80;
+}
+
+.ingredients h2 span {
+  color: rgb(134, 239, 172);
+  background: #14532d4d;
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nutritions-list {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  margin: 1rem 0;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.nutritions-list li {
+  width: 100%;
+}
+
+.ntr-type {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.ntr-amount {
+  font-weight: 600;
+}
+
+@media (width < 768px) {
+  .ingredients h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ingredients-list li {
+    font-size: 15px;
+    margin-bottom: 0.4rem;
+  }
+
+  .ntr-type {
+    font-size: 11px;
+  }
+
+  .ntr-amount {
+    font-size: 14px;
+  }
+}

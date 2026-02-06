@@ -1,0 +1,34 @@
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 1rem;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.site-nav {
+  border-bottom: 1px solid #444;
+}
+
+.site-nav h2 {
+  font-size: 20px;
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #111;
+  z-index: 222;
+}

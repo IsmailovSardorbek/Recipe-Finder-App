@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1,
+    "title": "Roasted Sweet Potato & Quinoa Salad",
+    "preferences": ["Vegan", "Gluten-Free"],
+    "mealTypes": ["Lunch", "Dinner"],
+    "totalTime": "35m",
+    "numberOfCalories": "420",
+    "isFavorite": false,
+    "numberOfServings": 4,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "2 large sweet potatoes, cubed",
+      "1 cup quinoa, uncooked",
+      "2 cups kale, chopped",
+      "1/4 cup cranberries",
+      "1/4 cup pecans",
+      "Olive oil",
+      "Lemon dressing"
+    ],
+    "instructions": [
+      "Preheat oven to 400°F (200°C).",
+      "Toss sweet potatoes with olive oil, salt, and pepper. Roast for 25 minutes.",
+      "Cook quinoa according to package instructions.",
+      "Massage kale with a little olive oil to soften.",
+      "Combine all ingredients in a large bowl and toss with dressing."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "12 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "58 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "18 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Creamy Mushroom Risotto",
+    "preferences": ["Vegetarian"],
+    "mealTypes": ["Dinner"],
+    "totalTime": "45m",
+    "numberOfCalories": "580",
+    "numberOfServings": 4,
+    "isFavorite": false,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "1.5 cups arborio rice",
+      "1 lb mixed mushrooms",
+      "4 cups vegetable broth",
+      "1/2 cup white wine",
+      "1/2 cup parmesan cheese",
+      "2 shallots, diced",
+      "Butter"
+    ],
+    "instructions": [
+      "Sauté mushrooms in butter until browned. Remove from pan.",
+      "Sauté shallots until translucent. Add rice and toast for 2 minutes.",
+      "Deglaze with wine.",
+      "Add warm broth one ladle at a time, stirring constantly.",
+      "Stir in mushrooms and parmesan at the end."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "14 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "75 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "22 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Avocado Toast with Poached Egg",
+    "preferences": ["Vegetarian"],
+    "mealTypes": ["Breakfast"],
+    "totalTime": "15m",
+    "numberOfCalories": "320",
+    "numberOfServings": 2,
+    "isFavorite": false,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "2 slices sourdough bread",
+      "1 ripe avocado",
+      "2 eggs",
+      "Red pepper flakes",
+      "Lemon juice",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Toast the bread slices.",
+      "Mash avocado with lemon juice, salt, and pepper.",
+      "Poach eggs in simmering water for 3-4 minutes.",
+      "Spread avocado on toast and top with egg.",
+      "Sprinkle with red pepper flakes."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "16 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "24 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "18 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "preferences": ["Keto", "Gluten-Free", "Paleo"],
+    "mealTypes": ["Dinner"],
+    "title": "Grilled Salmon with Asparagus",
+    "totalTime": "20m",
+    "numberOfCalories": "450",
+    "numberOfServings": 2,
+    "isFavorite": false,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "2 salmon fillets",
+      "1 bunch asparagus",
+      "1 lemon, sliced",
+      "Garlic powder",
+      "Olive oil",
+      "Fresh dill"
+    ],
+    "instructions": [
+      "Season salmon with garlic powder, salt, and pepper.",
+      "Toss asparagus with olive oil.",
+      "Grill salmon and asparagus over medium-high heat for 8-10 minutes.",
+      "Serve with lemon slices and fresh dill."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "34 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "8 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "28 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Berry Smoothie Bowl",
+    "preferences": ["Vegan", "Gluten-Free"],
+    "mealTypes": ["Breakfast"],
+    "totalTime": "10m",
+    "numberOfCalories": "280",
+    "numberOfServings": 1,
+    "isFavorite": false,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "1 cup frozen mixed berries",
+      "1 banana",
+      "1/2 cup almond milk",
+      "1 tbsp chia seeds",
+      "Granola for topping",
+      "Fresh fruit for topping"
+    ],
+    "instructions": [
+      "Blend berries, banana, and almond milk until smooth.",
+      "Pour into a bowl.",
+      "Top with granola, fresh fruit, and chia seeds."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "6 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "52 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "8 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Spicy Chicken Tacos",
+    "preferences": ["Glutten-Free"],
+    "mealTypes": ["Dinner", "Lunch"],
+    "totalTime": "25m",
+    "numberOfCalories": 520,
+    "numberOfServings": 4,
+    "isFavorite": false,
+    "imgUrl": "/images/image-",
+    "ingredients": [
+      "1 lb chicken breast",
+      "Taco seasoning",
+      "8 corn tortillas",
+      "Pico de gallo",
+      "Avocado",
+      "Lime wedges"
+    ],
+    "instructions": [
+      "Season chicken with taco seasoning.",
+      "Grill or pan-fry chicken until cooked through.",
+      "Warm tortillas.",
+      "Slice chicken and assemble tacos with toppings."
+    ],
+    "nutritions": [
+      {
+        "type": "protein",
+        "amount": "42 g",
+        "style": {
+          "color": "rgb(147 197 253)",
+          "background": "#1e3a8a33",
+          "border": "1px solid rgb(30 64 175)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "carbs",
+        "amount": "45 g",
+        "style": {
+          "color": "rgb(253 186 116)",
+          "background": "#7c2d1233",
+          "border": "1px solid rgb(154 52 18)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      },
+      {
+        "type": "fat",
+        "amount": "18 g",
+        "style": {
+          "color": "rgb(134 239 172)",
+          "background": "#14532d33",
+          "border": "1px solid rgb(22 101 52)",
+          "padding": "0.6rem 1.5rem",
+          "borderRadius": "0.7rem"
+        }
+      }
+    ]
+  }
+]

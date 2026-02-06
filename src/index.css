@@ -1,0 +1,33 @@
+/* rgb(168, 162, 158) */
+/* CORAL rgb(249, 115, 22) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  font-family:
+    Georgia,
+    Cambria,
+    Times New Roman,
+    serif;
+  background-color: #111;
+  color: #fff;
+}
+
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid rgb(68 64 60);
+}

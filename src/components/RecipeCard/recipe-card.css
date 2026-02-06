@@ -1,0 +1,123 @@
+.wrapper {
+  padding: 0 1rem;
+}
+
+.recipe-card {
+  border: 1px solid rgb(68 64 60);
+  border-radius: 1rem;
+  max-width: 800px;
+  background-color: rgb(41 37 36);
+  transform: translateY(-20%);
+  padding: 2rem 2.5rem;
+  margin: 0 auto;
+}
+
+.food-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: sans-serif;
+  margin-bottom: 1rem;
+}
+
+.card-top-left {
+  display: flex;
+  gap: 1rem;
+}
+
+.preferences,
+.meal-types {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 14px;
+}
+
+.recipe-card .like-btn {
+  top: 26px;
+  font-size: 20px;
+  right: 20px;
+}
+
+.preferences div {
+  color: rgb(134, 239, 172);
+  background: #14532d4d;
+  border: 1px solid rgb(34, 197, 94);
+  padding: 0.3rem 0.5rem;
+  border-radius: 1rem;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.meal-types div {
+  padding: 0.3rem 0.5rem;
+  border-radius: 1rem;
+  font-weight: 600;
+  font-size: 12px;
+  color: rgb(253 186 116);
+  background-color: #7c2d124d;
+}
+
+.recipe-card h1 {
+  margin-bottom: 3.5rem;
+}
+
+.info-bar__content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.info-bar {
+  font-family: sans-serif;
+  margin: 1.5rem 0;
+}
+
+.bar-item {
+  text-align: center;
+  position: relative;
+  width: max-content;
+}
+
+.total-time,
+.total-calories,
+.total-servings {
+  margin-bottom: 0.3rem;
+  color: rgb(168 162 158);
+}
+
+.bar-item span {
+  font-weight: 600;
+}
+
+.bar-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  width: 1px;
+  height: 70px;
+  background-color: rgb(68 64 60);
+  top: 15px;
+  right: -120%;
+  align-self: center;
+  top: 5px;
+}
+
+@media (width < 768px) {
+  .bar-item:not(:last-child)::after {
+    right: -60%;
+  }
+
+  .recipe-card h1 {
+    font-size: 1.3rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .total-time,
+  .total-calories,
+  .total-servings {
+    font-size: 14px;
+  }
+
+  .bar-item span {
+    font-size: 13px;
+  }
+}

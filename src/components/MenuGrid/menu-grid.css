@@ -1,0 +1,65 @@
+.menu-grid {
+  margin: 1rem 1rem 3.5rem 1rem;
+}
+
+.menu-wrapper {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.menu-item {
+  width: auto;
+}
+
+.prefs {
+  display: flex;
+  gap: 1rem;
+  position: absolute;
+  bottom: 1rem;
+  font-family: sans-serif;
+}
+
+.like-btn {
+  width: 35px;
+  height: 35px;
+  color: rgb(120, 113, 108);
+  background: #292524cc;
+  border-radius: 100%;
+  border: 0;
+  outline: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 17px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  position: absolute;
+  right: 0.5rem;
+}
+
+.like-btn:hover {
+  scale: 1.2;
+}
+
+.no-result {
+  text-align: center;
+  margin: 4rem 2rem;
+}
+
+.no-result h2 {
+  margin-bottom: 1rem;
+}
+
+.no-result p {
+  color: rgb(168, 162, 158);
+  font-family: sans-serif;
+  margin-bottom: 2rem;
+}
+
+.no-result span {
+  font-family: sans-serif;
+  color: rgb(249, 115, 22);
+  cursor: pointer;
+}

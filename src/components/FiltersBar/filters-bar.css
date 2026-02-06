@@ -1,0 +1,86 @@
+.filters-bar {
+  font-family: sans-serif;
+  color: rgb(168, 162, 158);
+  border: 1px solid rgb(68, 64, 60);
+  border-radius: 1rem;
+  padding: 0.8rem 1rem;
+  background: rgb(41, 37, 36);
+  margin: 0 1rem 2rem 1rem;
+}
+
+.bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bar-left {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.v-line {
+  width: 1px;
+  height: 18px;
+  background: rgb(168, 162, 158);
+}
+
+.filter-btn {
+  border: 0;
+  outline: 0;
+  padding: 0.6rem 1rem;
+  border-radius: 0.6rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: 0;
+  color: rgb(214, 211, 209);
+}
+
+.filter-btn:hover {
+  background-color: rgb(68, 64, 60);
+}
+
+.favs-btn {
+  border: 0;
+  outline: 0;
+  color: rgb(168, 162, 158);
+  cursor: pointer;
+  background: 0;
+  font-weight: 550;
+  transition: all 0.2s ease;
+}
+
+.favs-btn:hover {
+  color: #fff;
+}
+
+.bar-right {
+  color: rgb(168, 162, 158);
+  font-size: 14px;
+}
+
+.active {
+  color: rgba(249, 115, 22);
+  background: rgba(249, 115, 22, 0.1);
+}
+
+@media (width < 768px) {
+  .filter-btn {
+    font-size: 14px;
+  }
+
+  .favs-btn {
+    font-size: 12px;
+  }
+
+  .bar-right {
+    font-size: 12px;
+  }
+}
